@@ -1,0 +1,99 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body{
+    background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShoTjKd2Z1LsDqDcrL2qtO4CjgFTGIW2IHOw&s');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    align-items: center;
+    display: flex;
+}
+
+.container{
+    width: 320px;
+    padding: 24px;
+    margin-left: 30%;
+    border: 2px solid rgb(49, 59, 5);
+    border-radius: 20px;
+    background-color: rgb(173, 238, 173);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+    text-align: center;
+    color: rgb(65, 47, 2);
+}
+
+h2{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.subtitle{
+    font-size: 18px;
+    opacity: 0.8;
+    margin-top: 6px;
+    margin-bottom: 20px;
+}
+
+#score{
+    margin-bottom: 8px;
+}
+
+.input-group{
+    display: flex;
+    margin: 15px 0px;
+    justify-content: center;
+    gap: 10px;
+}
+
+input{
+    border-radius: 8px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+input:focus{
+    background-color: rgb(237, 228, 173);
+}
+
+#restart, #check-btn{
+    border: 2px solid darkgreen;
+    border-radius: 8px;
+    background-color: rgb(214, 236, 141);
+    color: rgb(69, 40, 5);
+    font-weight: 600;
+    cursor: pointer;
+    padding: 6px;
+    transition: 0.25s;
+}
+
+#check-btn{
+    padding: 0px 18px;
+    height: 30px;
+}
+
+#restart{
+    width: 60%;
+    padding: 4px;
+    height: 35px;
+}
+
+#restart:hover, #check-btn:hover{
+    background-color: darkcyan;
+    color: lightgoldenrodyellow;
+    transform: translateY(-2px);
+}
+
+#restart:active, #check-btn:active{
+    transform: scale(0.9);
+}
+
+#hint{
+    margin-top: 15px;
+    color: black;
+}
